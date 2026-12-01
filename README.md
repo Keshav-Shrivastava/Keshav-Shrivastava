@@ -1,11 +1,11 @@
 #                                              Hi 👋, I'm Keshav Kumar Raj
 
-### 🚀 Java Developer | DSA Learner | Backend Enthusiast
+### 🚀 Frontend Developer | DSA Learner 
 
 ---
 
 ## 👨‍💻 About Me
-- 💻 Passionate Backend Developer
+- 💻 Passionate Frontend Developer
 - 📚 Practicing Data Structures & Algorithms with JAVA
 - 🌱 Exploring AI, scalable backend systems, and modern web architectures
 - 🎯 Focused on solving real-world problems with technology
@@ -14,9 +14,9 @@
 ---
 
 ## 🛠️ Tech Stack
-- 💻 Java | C++
-- 🌱 Spring Boot | REST APIs
-- 🌐 HTML | CSS
+- 💻 Java | JavaScript
+- 🌱 JavaScript | React 
+- 🌐 HTML | CSS | TailwindCss
 - 🛢️ MySQL
 - ⚙️ Git & GitHub
 
