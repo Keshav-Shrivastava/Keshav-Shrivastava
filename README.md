@@ -14,7 +14,7 @@
 ---
 
 ## 🛠️ Tech Stack
-- 💻 Java | JavaScript
+- 💻 Java | JavaScript | React
 - 🌱 JavaScript | React 
 - 🌐 HTML | CSS | TailwindCss
 - 🛢️ MySQL
